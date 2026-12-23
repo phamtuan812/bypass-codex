@@ -1,0 +1,15 @@
+# Dependencies & build artifacts
+node_modules/
+unlocker/node_modules/
+unlocker/build/
+unlocker/dist/
+*.exe
+*.old.*
+*.zip
+
+# Local notes, logs & debug dumps
+txt.txt
+*.log
+debug/
+__pycache__/
+*.pyc
